@@ -194,10 +194,10 @@ const EbookPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
             {[{ title: 'The Great Gatsby', author: 'F. Scott Fitzgerald', image: '/assets/images/book1.jpg' },
               { title: '1984', author: 'George Orwell', image: '/assets/images/book2.jpg' },
-              { title: 'Moby Dick', author: 'Herman Melville', image: '/assets/images/book3.jpg' }
+              { title: 'Moby Dick', author: 'Herman Melville', image: 'assets/images/book3.jpg' }
             ].map((book, index) => (
               <div key={index} className="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transform transition-all duration-300">
-                <img src={book.image} alt={book.title} className="w-full h-64 object-cover" />
+                <img src={book.image} alt={book.title} className="w-full h-61 object-cover" />
                 <div className="p-4">
                   <h3 className="text-xl font-semibold text-gray-800">{book.title}</h3>
                   <p className="text-gray-600">by {book.author}</p>
